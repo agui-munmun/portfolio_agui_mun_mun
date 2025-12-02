@@ -1,0 +1,20 @@
+div {
+    width: 250px;
+    height: 150px;
+    background-color: rgb(219, 173, 254);
+    margin: 5px;
+    margin: 0 20px;
+    /* izquierda y derecha con un valor*/
+    margin: 0 30px 40px;
+    margin: 0 50px 60px 70px;
+    /* padding: 5px; */
+    padding-top: 15px;
+    /* padding-top para arriba */
+    padding-left: 20px;
+    padding-inline: 20px;
+    /* inine horizontal */
+    padding-block: 20px;
+    /* block arriba y abajo */
+    margin-inline-end: 30px;
+    border: #2c0129 2px solid;
+}
